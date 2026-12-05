@@ -2,6 +2,8 @@
 
 ## Não publicado
 
+## 0.4.1
+
 - O `CLAUDE.md` passa a ser link para o `AGENTS.md`.
 - O comando de atualização das skills no `CONTRIBUTING.md` inclui `-a antigravity-cli` e o README cita o Antigravity entre os agentes.
 

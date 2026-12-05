@@ -33,7 +33,7 @@
 
 ## O que é
 
-Este repositório é o modelo de livro do [Ebookfy](https://github.com/promovaweb/ebookfy), o CLI da Promovaweb que gera PDF, EPUB e MOBI a partir de capítulos Markdown. Ele traz a ficha `ebook.toml`, um livro de exemplo com sete capítulos, os textos editoriais e as 15 skills do Ebookfy instaladas para Claude Code, Codex e OpenCode.
+Este repositório é o modelo de livro do [Ebookfy](https://github.com/promovaweb/ebookfy), o CLI da Promovaweb que gera PDF, EPUB e MOBI a partir de capítulos Markdown. Ele traz a ficha `ebook.toml`, um livro de exemplo com sete capítulos, os textos editoriais e as 15 skills do Ebookfy instaladas para Claude Code, Codex, Antigravity e OpenCode.
 
 ## Primeiro uso
 

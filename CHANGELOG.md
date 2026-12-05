@@ -1,5 +1,10 @@
 # Changelog
 
+## Não publicado
+
+- O `CLAUDE.md` passa a ser link para o `AGENTS.md`.
+- O comando de atualização das skills no `CONTRIBUTING.md` inclui `-a antigravity-cli` e o README cita o Antigravity entre os agentes.
+
 ## 0.4.0
 
 - O modelo passa a ser público, sob a licença MIT: o livro criado a partir dele pertence a quem o escreve. As skills instaladas seguem a GNU AGPL 3.0 do Ebookfy.

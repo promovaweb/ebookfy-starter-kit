@@ -2,6 +2,11 @@
 
 ## Não publicado
 
+## 0.4.2
+
+- O README ganha a seção "Apoio", com as empresas que apoiam a Promovaweb:
+  StayCloud e Orkesio.
+
 ## 0.4.1
 
 - O `CLAUDE.md` passa a ser link para o `AGENTS.md`.

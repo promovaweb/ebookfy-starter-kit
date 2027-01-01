@@ -126,6 +126,18 @@ O manual completo acompanha o [Ebookfy](https://github.com/promovaweb/ebookfy), 
 - **Bugs e pedidos:** abra uma [issue](https://github.com/promovaweb/ebookfy-starter-kit/issues) com a versão, o sistema operacional e o passo a passo para reproduzir. Problemas do CLI vão para as [issues do Ebookfy](https://github.com/promovaweb/ebookfy/issues).
 - **Novidades:** acompanhe o [CHANGELOG](CHANGELOG.md) e as [releases](https://github.com/promovaweb/ebookfy-starter-kit/releases).
 
+<!-- colaboracao:inicio -->
+## Colabore
+
+Não recebemos pull requests neste repositório. Se você encontrou um erro, teve uma ideia ou quer propor uma melhoria, copie a frase abaixo e cole no seu agente de IA para abrir uma issue:
+
+```text
+Leia https://raw.githubusercontent.com/promovaweb/ebookfy-starter-kit/main/CONTRIBUTING.md e abra para mim uma issue no repositório promovaweb/ebookfy-starter-kit. O que eu quero contar: <escreva aqui o erro, a ideia ou a melhoria, do seu jeito>
+```
+
+Prefere escrever direto pelo navegador? [Abra uma issue no GitHub](https://github.com/promovaweb/ebookfy-starter-kit/issues/new/choose).
+<!-- colaboracao:fim -->
+
 ## Contribuir
 
 Leia o [guia de contribuição](CONTRIBUTING.md). O livro de exemplo e as skills nascem no [Ebookfy](https://github.com/promovaweb/ebookfy) e são copiados para cá.

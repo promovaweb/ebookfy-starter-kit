@@ -31,6 +31,23 @@
   <a href="CHANGELOG.md">Changelog</a>
 </p>
 
+## Comece com seu agente
+
+Copie o bloco abaixo, troque o trecho entre colchetes pelo livro que você quer escrever e envie ao seu agente de código (Claude Code, Codex, Cursor, Antigravity ou Muse):
+
+```text
+Quero criar o meu livro usando o Ebookfy Starter Kit da Promovaweb.
+
+O livro que eu quero escrever: [ESCREVA AQUI, por exemplo: um guia prático sobre automação com n8n para pequenas equipes, com capítulos curtos e exemplos reais]
+
+Antes de criar arquivos ou editar o projeto, leia este arquivo inteiro e siga na ordem:
+https://raw.githubusercontent.com/promovaweb/ebookfy-starter-kit/main/COMECE-COM-AGENTE.md
+
+Confira meu ambiente, instale o Ebookfy, inicie o livro a partir do template, me diga se falta algum conversor (Pandoc, WeasyPrint ou Calibre), organize o ebook.toml e o primeiro sumário com a skill certa e me mostre como compilar com ebookfy build. Não peça senhas nem chaves na conversa.
+```
+
+Quer ler o passo a passo completo antes de enviar? Veja [COMECE-COM-AGENTE.md](COMECE-COM-AGENTE.md).
+
 ## O que é
 
 Este repositório é o modelo de livro do [Ebookfy](https://github.com/promovaweb/ebookfy), o CLI da Promovaweb que gera PDF, EPUB e MOBI a partir de capítulos Markdown. Ele traz a ficha `ebook.toml`, um livro de exemplo com sete capítulos, os textos editoriais e as 15 skills do Ebookfy instaladas para Claude Code, Codex, Antigravity e OpenCode.

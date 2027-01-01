@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.4.4 - 2027-01-01
+
+<!-- resumo -->
+- Um texto pronto para copiar e colar: seu agente de IA confere o ambiente, cria o livro e mostra como gerar o PDF e o EPUB.
+<!-- /resumo -->
+
+### Adicionado
+
+- Adicionada a seção `## Comece com seu agente` no `README.md` e o guia `COMECE-COM-AGENTE.md` na raiz para agentes criarem livros novos a partir do template.
+
 ## 0.4.3 - 2027-01-01
 
 <!-- resumo -->
@@ -9,8 +19,6 @@
 ### Alterado
 
 - Adicionada a seção `## Colabore` no `README.md`, o guia para abrir issues com agente no `CONTRIBUTING.md` e os modelos de issue `erro.yml`, `ideia.yml` e `melhoria.yml`, removendo pedidos de pull request.
-
-## Não publicado
 
 ## 0.4.2
 
